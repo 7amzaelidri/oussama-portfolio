@@ -9,22 +9,21 @@ import Services from "./components/Services";
 import { Work } from "./components/Work";
 import Navbar from "./components/Navbar";
 
-
-
 export default function Home() {
-
   const [isDarkMode, setIsDarkMode] = useState(true);
-
 
   useEffect(() => {
     const savedTheme = localStorage.theme;
-    if (savedTheme === "dark" || (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+    if (
+      savedTheme === "dark" ||
+      (!("theme" in localStorage) &&
+        window.matchMedia("(prefers-color-scheme: dark)").matches)
+    ) {
       setIsDarkMode(true);
     } else {
       setIsDarkMode(false);
     }
   }, []);
-
 
   useEffect(() => {
     if (isDarkMode) {
@@ -36,7 +35,6 @@ export default function Home() {
     }
   }, [isDarkMode]);
 
-
   return (
     <>
       <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
@@ -44,9 +42,9 @@ export default function Home() {
       <About isDarkMode={isDarkMode} />
       <Services isDarkMode={isDarkMode} />
       <Work isDarkMode={isDarkMode} />
+
       <Contact isDarkMode={isDarkMode} />
       <Footer isDarkMode={isDarkMode} />
     </>
-
   );
 }

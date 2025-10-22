@@ -36,6 +36,55 @@ import send_icon from './send-icon.png';
 import right_arrow_bold from './right-arrow-bold.png';
 import right_arrow_bold_dark from './right-arrow-bold-dark.png';
 
+// 🖥️ Web Design (Sites)
+import site1 from './public/site1.png'
+import site2 from './public/site2.png'
+import site3 from './public/site3.png'
+import site4 from './public/site4.png'
+import site5 from './public/site5.png'
+import site6 from './public/site6.png'
+import site7 from './public/site7.png'
+import site8 from './public/site8.png'
+
+// 📱 Mobile Apps
+import app0 from './public/app0.png'
+import app1 from './public/app1.png'
+import app2 from './public/app2.png'
+import app3 from './public/app3.png'
+import app4 from './public/app4.png'
+import app5 from './public/app5.png'
+import app6 from './public/app6.png'
+import app7 from './public/app7.png'
+import app8 from './public/app8.png'
+import app9 from './public/app9.png'
+import app10 from './public/app10.png'
+
+// 🎨 Branding Design
+import brand1 from './public/brand1.png'
+import brand2 from './public/brand2.png'
+import brand3 from './public/brand3.png'
+import brand4 from './public/brand4.png'
+import brand5 from './public/brand5.png'
+import brand6 from './public/brand6.png'
+import brand7 from './public/brand7.png'
+import brand8 from './public/brand8.png'
+import brand9 from './public/brand9.png'
+import brand10 from './public/brand10.png'
+
+// 🛍️ Product Design
+import prod1 from './public/prod1.png'
+import prod2 from './public/prod2.png'
+import prod3 from './public/prod3.png'
+import prod4 from './public/prod4.png'
+import prod5 from './public/prod5.png'
+import prod6 from './public/prod6.png'
+import prod7 from './public/prod7.png'
+import prod8 from './public/prod8.png'
+import prod9 from './public/prod9.png'
+import prod10 from './public/prod10.png'
+
+
+
 export const assets = {
     user_image,
     code_icon,
@@ -73,42 +122,50 @@ export const assets = {
     right_arrow,
     send_icon,
     right_arrow_bold,
-    right_arrow_bold_dark
+    right_arrow_bold_dark,
+    site1,site2,site3,site4,site5,site6,site7,site8,app0, app1, app2, app3, app4, app5, app6, app7, app8, app9, app10,
+  brand1, brand2, brand3, brand4, brand5, brand6, brand7, brand8, brand9, brand10,
+  prod1, prod2, prod3, prod4, prod5, prod6, prod7, prod8, prod9, prod10,
 };
 
 export const workData = [
-    {
-        title: 'Frontend project',
-        description: 'Web Design',
-        bgImage: '/work-1.png',
-    },
-    {
-        title: 'Geo based app',
-        description: 'Mobile App',
-        bgImage: '/work-2.png',
-    },
-    {
-        title: 'Photography site',
-        description: 'Web Design',
-        bgImage: '/work-3.png',
-    },
-    {
-        title: 'UI/UX designing',
-        description: 'UI/UX Design',
-        bgImage: '/work-4.png',
-    },
-]
+  {
+    title: 'Graphics design',
+    description: 'Web Design',
+    bgImage: '/work-1.png',
+    link: '/bento-grid-demo', // الصفحة الأولى
+  },
+  {
+    title: 'Graphics design',
+    description: 'Mobile App',
+    bgImage: '/work-2.png',
+    link: '/bento-grid-demo2', // الصفحة الثانية
+  },
+  {
+    title: 'Graphics design',
+    description: 'Products Design',
+    bgImage: '/work-3.png',
+    link: '/bento-grid-demo3', // الصفحة الثالثة
+  },
+  {
+    title: 'Branding Design',
+    description: 'Branding Design',
+    bgImage: '/work-4.png',
+    link: '/bento-grid-demo4', // الصفحة الرابعة
+  },
+];
+
 
 export const serviceData = [
-    { icon: assets.web_icon, title: 'Web design', description: 'Web development is the process of building, programming...', link: '' },
-    { icon: assets.mobile_icon, title: 'Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
-    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX design focuses on creating a seamless user experience...', link: '' },
     { icon: assets.graphics_icon, title: 'Graphics design', description: 'Creative design solutions to enhance visual communication...', link: '' },
+    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX design focuses on creating a seamless user experience...', link: '' },
+    { icon: assets.web_icon, title: 'Web design', description: 'Web development is the process of building, programming...', link: '' },
+    { icon: assets.mobile_icon, title: 'design Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
 ]
 
 export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Tech in Computer Science' },
+    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'Vocational Diploma in Graphic Design' },
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Tools', description: 'Photoshop illustator , in Design Adobe XD , Premere Pro' },
     { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
 ];
 
